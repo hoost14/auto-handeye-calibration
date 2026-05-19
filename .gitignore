@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Runtime outputs
+log/
+*.log
+calibration_result*.csv
+calibration_validation*.json
+*.bag
+*.pcd
+*.ply
+*.npy
+*.npz
+
+# Notebook/editor state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Local Codex/agent workspace metadata
+.agents/
+.codex/
+
+# OS files
+.DS_Store
+Thumbs.db
